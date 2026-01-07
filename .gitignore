@@ -1,0 +1,21 @@
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+env/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Environment variables / secrets
+.env
+
+# Logs
+*.log
